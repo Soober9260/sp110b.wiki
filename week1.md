@@ -26,4 +26,18 @@ gcc -S main.c -o main.s
 # 使用 -c 會把 組合語言 轉成 目的檔(16進位，一種特殊格式) 
 gcc -c hello.s -o hello.o   
 ```
- [ggc 指令](https://gcc.gnu.org/onlinedocs/gcc-11.2.0/gcc/Option-Summary.html#Option-Summary)
+## 使用GDB進行Debug
+```
+$ gcc -g fact.c -o fact.o   
+$ gdb fact.o   # 進入gdb模式
+.....
+....
+(gdb)  	        # 這裡可以輸入命令 r(run; 全部執行) 或是 n(next; 一步一步執行)
+		# 可以加上中斷點 b(break)  後面可以加上數字或是文字(斷點位置)
+		# 如果要進去其他函式，可以使用 s
+		# p: print (p r 會印出r的變量，p x=1 會把 x 設成 1 後再印出)
+		# p 是 single assignment 會出現$
+		# c(continue): 可以用在p完，讓程式碼繼續走
+		# 如果有加上中斷點，可以使用 n(next) 進行下一步
+```
+ * [ggc 指令](https://gcc.gnu.org/onlinedocs/gcc-11.2.0/gcc/Option-Summary.html#Option-Summary)
