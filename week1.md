@@ -26,4 +26,4 @@ gcc -S main.c -o main.s
 # 使用 -c 會把 組合語言 轉成 目的檔(16進位，一種特殊格式) 
 gcc -c hello.s -o hello.o   
 ```
-gcc指令集: https://gcc.gnu.org/onlinedocs/gcc-11.2.0/gcc/Option-Summary.html#Option-Summary
+ [ggc 指令](https://gcc.gnu.org/onlinedocs/gcc-11.2.0/gcc/Option-Summary.html#Option-Summary)
