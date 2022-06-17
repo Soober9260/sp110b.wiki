@@ -1,3 +1,6 @@
+[圖片來源1](https://www.slideshare.net/ccckmit/7-73472909)
+
+[圖片來源2](https://www.slideshare.net/ccckmit/8-73472916)
 ## 語法理論
 高階語言使用的語法，主要分為
 1. 詞彙層次: 使用正規表達式(RE: Regular Expression)
